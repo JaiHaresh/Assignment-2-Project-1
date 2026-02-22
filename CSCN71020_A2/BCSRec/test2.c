@@ -38,13 +38,17 @@ void test_setWidth_GivenMaxValue_SetsWidth(){
     assert(width == 99);
 }
 
-void main(){
+int main(){
     test_setLength_GivenValue_SetsLength();
     test_setLength_GivenMinValue_SetsLength();
     test_setLength_GivenMaxValue_SetsLength();
     test_setWidth_GivenValue_SetsWidth();
     test_setWidth_GivenMinValue_SetsWidth();
     test_setWidth_GivenMaxValue_SetsWidth();
+
+    printf("Step 2 Task 2 passed\n");
+
+    return 0;
 }
 
 

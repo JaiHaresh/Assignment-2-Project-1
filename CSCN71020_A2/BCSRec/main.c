@@ -3,7 +3,7 @@
 
 #include "main.h"
 
-void main() {
+void app_main() {
 	int length = 1;
 	int width = 1;
 	bool continueProgram = true;
@@ -63,7 +63,7 @@ int getIntInput(char message[]) {
 	int scannedValues;
 	do {
 		printf("\n%s\n",message);
-		scannedValues = scanf_s("%i", &input);
+		scannedValues = scanf("%i", &input);
 		int buf;
 		while ((buf = getchar()) != '\n' && buf != EOF);
 	} while (scannedValues != 1);
@@ -83,7 +83,7 @@ void setWidth(int input, int *width) {
 }
 
 int getPerimeter(int *length, int *width) {
-	int perimeter = *length + *length + *width;
+	int perimeter = *length + *length + *width + *width;
 	return perimeter;
 }
 

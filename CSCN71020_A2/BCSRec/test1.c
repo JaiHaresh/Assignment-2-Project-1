@@ -18,9 +18,13 @@ void test_getArea_GivenTypicalValues_ReturnsCorrectArea(){
 
 }
 
-void main(){
+int main(){
     test_getPerimeter_GivenTypicalValues_ReturnsCorrectPerimeter();
     test_getArea_GivenTypicalValues_ReturnsCorrectArea();
+
+    printf("Step 2 Task 1 unit test passed\n");
+
+    return 0;
 }
 
 
